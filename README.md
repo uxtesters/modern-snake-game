@@ -12,6 +12,14 @@ A lightweight browser-based Snake game rendered on an HTML canvas and served wit
 - Your high score is saved in the browser.
 - Fill the board to become the **Champion Snake Trojan**.
 
+## Gameplay demo
+
+![Animated gameplay demo](assets/VID.gif)
+
+## Screenshot
+
+![Game start screen](assets/DEMO.png)
+
 ## Run locally
 
 Requires Node.js and npm.
